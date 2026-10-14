@@ -15,7 +15,7 @@ public class DuplicateNumbersInArray {
             {
                 if (arr[i]==arr[j]&& !s.contains(arr[i]))
                 {
-                    System.out.println(arr[i]);
+                    System.out.print(arr[i]+" ");
                     s.add(arr[i]); // Add the element to set after printing
 
                 }
